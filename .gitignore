@@ -1,0 +1,10 @@
+﻿.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.obsidian/
+__pycache__/
+*.pyc
+.env
+.venv/
+_tmp*
